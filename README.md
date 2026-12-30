@@ -71,4 +71,4 @@ npm run build   # builds index.html, the self-contained demo
 
 ---
 
-<sub>Designed and built by [Saravanakumar](https://github.com/saravanakumar-ux), with AI as a building partner. MIT licensed.</sub>
+<sub>Designed and built by [Saravanakumar](https://github.com/saravanakumar-ux) and [Deepika](https://github.com/deepika20400-arch), with AI as a building partner. MIT licensed.</sub>
